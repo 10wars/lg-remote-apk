@@ -1,0 +1,1 @@
+// DevicesAdapter.kt placeholder
